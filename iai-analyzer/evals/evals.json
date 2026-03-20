@@ -1,0 +1,17 @@
+{
+  "skill_name": "iai-analyzer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Analyze this research paper using the IAI model: /home/mawa/projects/claw/research/test-docs/codefix-assistant.md",
+      "expected_output": "A folder named 'codefix-assistant-iai-analysis' created next to the input file, containing analysis.md with: IAI entity table, numbered active relations, ASCII paradigm graph, and paradigm classification. Expected paradigm: P4 (pre-invocation, artifact-grounded — user selects code region before invoking the LLM) combined with P12 (post-invocation artifact refinement — the LLM proposes interactive markers for the user to accept/reject on the artifact).",
+      "files": ["/home/mawa/projects/claw/research/test-docs/codefix-assistant.md"]
+    },
+    {
+      "id": 2,
+      "prompt": "Run an IAI analysis on this design document: /home/mawa/projects/claw/research/test-docs/sketchgen-image-editor.md",
+      "expected_output": "A folder named 'sketchgen-image-editor-iai-analysis' created next to the input file, containing analysis.md with: IAI entity table, numbered active relations, ASCII paradigm graph, and paradigm classification. Expected paradigm: P3 (pre-invocation, prompt-only — user's sketch and text both feed into the instruction before GenAI is called; the sketch is a non-linguistic interaction that forms part of the augmented instruction alongside the text prompt).",
+      "files": ["/home/mawa/projects/claw/research/test-docs/sketchgen-image-editor.md"]
+    }
+  ]
+}
